@@ -42,7 +42,7 @@ The server listens on `127.0.0.1:9001` and stores files in `server_files/`. The 
 
 ## Project status
 
-The server and vector implementations are currently available. The client implementation and additional documentation will follow.
+The server, client, and vector implementations are currently available. Further documentation and improvement will come in the near future.
 
 ## Development background
 
